@@ -1,7 +1,11 @@
+<p align="center">
+  <img width="100%" alt="Ahmed, Software Engineer, UC Berkeley CS '26. The Campanile and Sather Gate, with the sun setting behind the Golden Gate Bridge." src="assets/banner.svg"/>
+</p>
+
 <h1 align="center">Hey, I'm Ahmed 👋</h1>
 
 <p align="center">
-  Software engineer, UC Berkeley CS '26.<br/>
+  Software Engineer, UC Berkeley CS '26.<br/>
   I like problems that don't have an obvious answer yet, and fixing the small bugs that annoy everyone.
 </p>
 
@@ -15,29 +19,42 @@
   <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white"/>
 </p>
 
-### What I'm working on
+<img width="100%" alt="" src="assets/divider.svg"/>
 
-- 🏫 **Sabora**: co-founder and software engineer. A bilingual (Arabic and English) learning platform for schools
+### 🚀 What I'm working on
+
+- 🏫 **Sabora**: Co-Founder and Software Engineer. A bilingual (Arabic and English) learning platform for schools
 - 🧩 **An ERP system**: one core, with modules for different kinds of businesses
 - 🌍 **Open source**: small fixes to tools I like
 
-### Before that
+### 🐻 Before that
 
-- 🤖 AI trainer for software engineering, Handshake AI Fellowship
+- 🤖 AI Trainer for Software Engineering, Handshake AI Fellowship
 - 🧑‍🏫 Taught full-stack web development and discrete math at UC Berkeley
-- 💻 Software engineering intern, sKora Tech AI
+- 💻 Software Engineering Intern, sKora Tech AI
 
-### Things you can look at
+<img width="100%" alt="" src="assets/divider.svg"/>
+
+### 🌍 Lately in open source
+
+| Project | What I worked on | Status |
+| :-- | :-- | :-- |
+| **Recharts** | Axis labels that were drawn on top of the chart on Arabic pages | [![Pull request status](https://img.shields.io/github/pulls/detail/state/recharts/recharts/8702?style=flat-square&label=PR&labelColor=003262)](https://github.com/recharts/recharts/pull/8702) |
+| **React DayPicker** | Weekday names that were a day off in the Hijri, Hebrew and Ethiopic calendars | [![Pull request status](https://img.shields.io/github/pulls/detail/state/gpbl/react-day-picker/3066?style=flat-square&label=PR&labelColor=003262)](https://github.com/gpbl/react-day-picker/pull/3066) |
+| **date-fns** | 6 PM that was read as 6 AM in Egyptian Arabic | [![Pull request status](https://img.shields.io/github/pulls/detail/state/date-fns/date-fns/4693?style=flat-square&label=PR&labelColor=003262)](https://github.com/date-fns/date-fns/pull/4693) |
+
+### ✨ Things you can look at
 
 - 📈 **[stock-prediction-platform](https://github.com/ahugais/stock-prediction-platform)**: a forecasting pipeline that tests itself against its own history, and tells you when it's no better than a coin flip
 - 🍽️ **[ucbmealz](https://github.com/ahugais/ucbmealz)**: meal picks from Berkeley's dining hall menus
 - 🌐 **[personal-website](https://github.com/ahugais/personal-website)**: my corner of the internet
 
-### Say hi
+<img width="100%" alt="" src="assets/divider.svg"/>
 
-📫 [ahugais@berkeley.edu](mailto:ahugais@berkeley.edu) · [LinkedIn](https://www.linkedin.com/in/ahmed-hugais/)
+### 💬 Say hi
 
-🗣️ I speak Arabic and English, and I have strong opinions about right-to-left layouts.
+<a href="mailto:ahugais@berkeley.edu"><img alt="Email ahugais@berkeley.edu" src="https://img.shields.io/badge/ahugais%40berkeley.edu-FDB515?style=for-the-badge"/></a>
+<a href="https://www.linkedin.com/in/ahmed-hugais/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-003262?style=for-the-badge"/></a>
 
 <p align="center">
   <picture>

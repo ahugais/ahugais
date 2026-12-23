@@ -21,8 +21,8 @@ jobs:
         with:
           github_user_name: ahugais
           outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+            dist/snake.svg?color_snake=#FDB515&color_dots=#ebedf0,#b9d3e6,#6ba3c7,#3b7ea1,#003262
+            dist/snake-dark.svg?color_snake=#FDB515&color_dots=#161b22,#0b3a66,#1f6496,#3b8fc4,#80c4ec
 
       - name: Save the images to the output branch
         run: |
