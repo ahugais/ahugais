@@ -41,7 +41,7 @@
 | :-- | :-- | :-- |
 | **Recharts** | Axis labels that were drawn on top of the chart on Arabic pages | [![Pull request status](https://img.shields.io/github/pulls/detail/state/recharts/recharts/8702?style=flat-square&label=PR&labelColor=003262)](https://github.com/recharts/recharts/pull/8702) |
 | **React DayPicker** | Weekday names that were a day off in the Hijri, Hebrew and Ethiopic calendars | [![Pull request status](https://img.shields.io/github/pulls/detail/state/gpbl/react-day-picker/3066?style=flat-square&label=PR&labelColor=003262)](https://github.com/gpbl/react-day-picker/pull/3066) |
-| **date-fns** | 6 PM that was read as 6 AM in Egyptian Arabic | [![Pull request status](https://img.shields.io/github/pulls/detail/state/date-fns/date-fns/4693?style=flat-square&label=PR&labelColor=003262)](https://github.com/date-fns/date-fns/pull/4693) |
+| **PrimeLocale** | Arabic, Thai and Urdu labels and month names | [![Pull request status](https://img.shields.io/github/pulls/detail/state/primefaces/primelocale/289?style=flat-square&label=PR&labelColor=003262)](https://github.com/primefaces/primelocale/pull/289) |
 
 ### ✨ Things you can look at
 
